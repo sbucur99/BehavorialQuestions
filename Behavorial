@@ -1,0 +1,35 @@
+1. Tell me about a time when you had a conflict with a team member. How did you approach the situation, and what was the outcome? (template; JPMorgan)
+"Our BI developer wanted to build some exception rules right in Power BI to hit a deadline. I wanted them in gold, so the dashboard always matched the Synapse tables finance and audit used. I started with his concern, the deadline, then showed him an example where his version would've counted pending payments as exceptions. So I added the logic to gold that same sprint, and he kept full ownership of the report. Totals tied, it became a team standard, and we worked really well together after that."
+ 
+Backup (you as the lead):
+"Two of my engineers disagreed on how to dedupe payments, and it was stalling in PR comments. I got them on a call, heard both sides, and made the risk concrete: a full-row hash misses resends with an updated status, so payments get counted twice. We tested both on a sample day, the keyed approach won, and the engineer who'd wanted the hash wrote the tests, so they owned part of it."
+ 
+2. Tell me about a significant mistake you made at work. How did you take responsibility, resolve the issue, and ensure it didn't happen again? (real; Eli Lilly)
+"At Lilly, a manifest file triggered each run, and I assumed sources only wrote it after a successful extract. I never made that a rule, and that was my miss. One night an ERP job failed halfway and still wrote its manifest. Our gate caught it, so nothing partial reached Redshift, but the data was late that morning. (confirm) I owned it, got the extract rerun, and replayed safely. Then I made 'manifest only after success' part of every source contract and added a missing-manifest alert."
+ 
+3. Describe a situation where you had to manage multiple competing priorities. How did you organize your time and ensure timely delivery? (template; JPMorgan)
+"During a cutover at JPMorgan, finance needed reconciliation sign-off by Friday, the same week as my PR reviews and on-call. So I ranked everything by what Friday depended on. I blocked my mornings for the reconciliation, swapped my on-call shift, handed two PR reviews to my mid-level engineer, and moved a smaller enhancement to the next sprint with the product owner. We got the sign-off on time. My rule: protect what the deadline depends on, and reset expectations early."
+ 
+4. In your previous roles, how did you interact with stakeholders? Did you communicate directly with them or primarily through your manager? (real; confirm details)
+"Mostly directly. At JPMorgan, the product owner introduced me at kickoff, and after that I worked with finance, risk and the source teams myself. I ran the data contract sessions and a weekly sync on match rules, kept it in their language, and followed up in writing. Anything that changed scope went through the PO. At Lilly and Allstate it was similar, with QA and compliance, and with actuaries and product managers."
+ 
+5. Tell me about a time when you failed to achieve an expected outcome. What did you learn, and how did it influence your approach going forward? (real lesson; Allstate)
+"At Allstate, I put full data contracts only on the priority feeds, to keep the migration on schedule. But the smaller partner feeds caused most of our late surprises, so testing ran long and a few cutovers slipped. (confirm) I went back and added contracts for every feed. The lesson: the contract is the cheapest place to catch a problem. At JPMorgan, I did it from day one: no feed goes live without one."
+ 
+6. Describe a situation where you took the initiative beyond your assigned responsibilities. What motivated you, and what impact did it have? (real; Eli Lilly)
+"At Lilly, every feed was onboarded with its own one-off script, which in a GMP environment is a compliance risk. Nobody asked me to fix it, but I wanted to make the right way the easy way. So alongside my normal work, I built reusable ingestion templates with standard audit columns, logging and release steps, and we moved [about a dozen] feeds onto them. New feeds became mostly configuration, and QA got the same audit trail every time."
+ 
+7. Tell me about a time when you demonstrated leadership skills to motivate your team during a challenging situation. (template; real structure)
+"Before the finance go-live at JPMorgan, we had a lot of feeds to onboard, and two of my junior engineers were stuck just following runbooks. So I set up a path: run the runbook, onboard a feed with my review, then own one end to end. I paired with each of them first, then let them run, and named their work in the finance sync. Within about two months, they owned their feeds, it freed me up, and we hit the date."
+ 
+8. Describe a situation where you were assigned a task outside your area of expertise. How did you approach it and ensure successful delivery? (real; Eli Lilly)
+"At Lilly, I had to keep our platform correct through an ERP modernization, and I'd never done ERP migration work. So I learned from the migration team what was changing, then made it measurable: a translation table from old keys to new, with a check that blocked any release with an unmapped key, and old and new extracts reconciled side by side before sign-off. History stayed intact, and reports across the cutover needed no rework."
+ 
+9. Share an example of a professional goal you set for yourself. What steps did you take to achieve it? (real)
+"My goal was to move into a lead role, so I took on one more piece of leadership in each job: mentoring at Volkswagen, owning 25-plus report cutovers at Allstate, and setting team standards and working with stakeholders at Lilly. That's what got me to the lead role at JPMorgan, leading four engineers while still building the core pieces. Next, I want to go deeper into platform architecture."
+ 
+10. Tell me about a difficult professional decision you had to make. What factors did you consider, and what was the outcome? (real; JPMorgan)
+"The business wanted real-time reconciliation at JPMorgan. I looked at correctness, since postings can arrive hours later, the analysts, who'd be buried in false exceptions, and where real time would actually help. So I recommended keeping it batch, showed examples of payments that looked missing at 3 p.m. and matched by close, and proposed a separate streaming lane for fraud instead. Finance agreed, and the decision stuck."
+ 
+11. Walk me through your problem-solving approach when dealing with a complex or unfamiliar issue at work. (real example)
+"Five steps: reproduce it and size the impact, narrow it down with data, find the root cause, fix it safely, and add a check so it doesn't come back. If it's unfamiliar, I find whoever knows that system first. For example, exceptions spiked one morning, the gate held the publish, and I traced it to late postings stamped a day off after an upstream cutoff change. I reloaded the day and added a date check at landing." 
