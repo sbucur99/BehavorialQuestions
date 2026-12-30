@@ -98,6 +98,8 @@ So I set up a path: run the runbook, then onboard a feed with my review, then ow
 
 I also named their work in our weekly finance sync, so the business knew who'd built it. Within about two months, each of them owned their own feeds, you could see the difference in stand-up, and it freed me up for the reconciliation work right when we needed it. We hit the go-live date. People just care more about work that's visibly theirs."
 
+**Extra closer (optional):** "It looked like it would slow us down at first, pairing instead of just doing it myself, but it's actually what got us to the date. Two people owning feeds beats one person doing everything."
+
 ---
 
 ## 8. Describe a situation where you were assigned a task outside your area of expertise. How did you approach it and ensure successful delivery?
@@ -107,6 +109,8 @@ I also named their work in our weekly finance sync, so the business knew who'd b
 I built a versioned crosswalk, basically a translation table from old keys to new keys, with a check that blocked any release if a legacy key wasn't mapped. And we ran the old and new extracts side by side for several cycles, reconciling counts and totals before the business signed off. History stayed continuous through the cutover, and reports that spanned it needed no rework.
 
 When I'm unsure about something, I don't guess. I find the person who knows, and I build a check that proves the answer."
+
+**Extra closer (optional):** "It's actually become one of my favorite kinds of work, coming into something unfamiliar and making it safe. Most of the skill carries over; it's mostly new vocabulary."
 
 > **If they ask what was hardest:** "Merged records: two old material numbers becoming one new one. The crosswalk had to handle many-to-one, and history had to roll up correctly."
 
@@ -118,6 +122,8 @@ When I'm unsure about something, I don't guess. I find the person who knows, and
 
 That's what let me step into the lead role at JPMorgan, leading four engineers while still building the core pieces myself. My next goal is going deeper into platform architecture."
 
+**Extra closer (optional):** "What I like about leading is that I still get to build. I don't want to move fully into management; I want to be the person who designs the platform and helps the team deliver it."
+
 ---
 
 ## 10. Tell me about a difficult professional decision you had to make. What factors did you consider, and what was the outcome?
@@ -128,6 +134,8 @@ So I recommended keeping reconciliation batch, and I backed it up with real exam
 
 Finance kept a clean exception queue, fraud got activity in near real time, and the decision stuck. Honestly, the hard part wasn't the tech. It was saying no with evidence and offering something better."
 
+**Extra closer (optional):** "I'm not against real time, I just think it should be used where it actually matters. In this case that was fraud, not reconciliation, and both teams ended up better off."
+
 > **If they ask what if they'd insisted:** "I'd have made the trade-off visible: real-time status, but with 'pending' as the default label until close, so analysts aren't chasing false exceptions. But the evidence made that unnecessary."
 
 ---
@@ -137,3 +145,5 @@ Finance kept a clean exception queue, fraud got activity in near real time, and 
 "I usually go through five steps. First, reproduce it and figure out the impact: who's affected and by when. Second, narrow it down with data: which feed, which business date, which step. Third, find the actual root cause, not just the symptom. Fourth, fix it safely. Our reruns are idempotent, so I can reload a day without double-counting. And fifth, make sure it doesn't come back: add a check and update the runbook. If it's unfamiliar, I add a step up front: find whoever knows that system, and build a small test to prove what's going on before I change anything.
 
 For example, one morning exceptions spiked. The impact was finance's queue, so the gate held the publish. I narrowed it to late-evening postings, all one day off. The root cause was an upstream change to the GL cutoff. I reloaded that business date once the extract was fixed, then added a business-date check at landing, so now it's caught before reconciliation runs."
+
+**Closing statement:** "For me, a fix isn't really done until there's a check that catches it next time. Otherwise you're just waiting for the same problem to come back."

@@ -109,3 +109,54 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 - **B.** "My thinking is, if the right way is also the easy way, people will just do it. You don't need to police standards if following them is less work than not following them."
 - **C.** "Nobody asked me to do it, but in a regulated environment, inconsistency eventually turns into an audit finding. I'd rather deal with it before someone else finds it."
 - **D.** "I like work like that, because it keeps paying off. Every feed we added after that was faster and safer, and nobody had to remember a long list of rules to get it right."
+
+---
+
+## 7. Leadership to motivate the team (juniors before go-live)
+
+**Kept: your ending ("People just care more about work that's visibly theirs."). Extra closer: Medium B**
+
+- **A.** "As a lead, my job is to become less necessary over time. If the team can only move fast when I'm doing the hard parts, I haven't really done my job."
+- **B (extra).** "It looked like it would slow us down at first, pairing instead of just doing it myself, but it's actually what got us to the date. Two people owning feeds beats one person doing everything."
+- **C.** "Naming their work in front of finance cost me nothing, but it meant a lot to them. Small recognition like that goes further than people think."
+- **D.** "Honestly, watching those two go from following runbooks to owning their feeds was one of the best parts of that project. It's the part of leading I enjoy most."
+
+---
+
+## 8. Outside your expertise (Lilly ERP crosswalk)
+
+**Kept: your ending ("I find the person who knows, and I build a check that proves the answer."). Extra closer: Medium C**
+
+- **A.** "I'm comfortable not knowing something at the start. What I'm not comfortable with is guessing, so I find the person who knows and build a check that proves we got it right."
+- **B.** "Turning the unknowns into something I could actually measure is what made it manageable. Once there was a check that blocked a bad release, I didn't have to rely on hoping it was right."
+- **C (extra).** "It's actually become one of my favorite kinds of work, coming into something unfamiliar and making it safe. Most of the skill carries over; it's mostly new vocabulary."
+
+---
+
+## 9. Professional goal (senior to lead)
+
+**Kept: your ending ("My next goal is going deeper into platform architecture."). Extra closer: Medium B**
+
+- **A.** "I got there one piece at a time, which I think made me a better lead, because I'd already done each part before I had the title. Now I want to keep growing toward platform architecture, but still stay close to the code."
+- **B (extra).** "What I like about leading is that I still get to build. I don't want to move fully into management; I want to be the person who designs the platform and helps the team deliver it."
+- **C.** "Each project added something different: mentoring, ownership, standards, stakeholders. Looking back, I'm glad I picked those up before I had the title, because that's what made the move feel natural."
+
+---
+
+## 10. Difficult decision (real-time vs batch)
+
+**Kept: your ending ("The hard part wasn't the tech. It was saying no with evidence and offering something better."). Extra closer: Medium C**
+
+- **A.** "I've learned that saying no goes a lot better when you bring evidence and a better option. People don't really want a specific technology, they want their problem solved, and that's what I tried to focus on."
+- **B.** "The hardest part wasn't technical at all, it was having that conversation with people who'd already made up their minds. Real examples from our own data did more than any argument I could have made."
+- **C (extra).** "I'm not against real time, I just think it should be used where it actually matters. In this case that was fraud, not reconciliation, and both teams ended up better off."
+
+---
+
+## 11. Problem-solving approach
+
+**Picked: Medium A**
+
+- **A (picked).** "For me, a fix isn't really done until there's a check that catches it next time. Otherwise you're just waiting for the same problem to come back."
+- **B.** "I try not to stop at making the symptom go away. In that example, reloading the day fixed that morning, but the date check at landing is what fixed it for good."
+- **C.** "Having a consistent approach helps most when I'm under pressure. When something's broken at 7 a.m. and finance is waiting, I don't want to be improvising."
