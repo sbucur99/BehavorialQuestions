@@ -8,7 +8,7 @@
 
 I started with his concern, the deadline, then explained mine: if the rules lived in the report, the dashboard could show different numbers than the Synapse tables finance and audit used, and in a SOX environment that's a real problem. I showed him an example where his version would've counted pending payments as exceptions.
 
-So we split it. I added the logic to gold that same sprint, so he didn't lose time, and he kept full ownership of the report. Totals tied before release, and we made it a standard: business logic in gold, presentation in the report. We worked really well together after that."
+So we split it. I added the logic to gold that same sprint, so he didn't lose time, and he kept full ownership of the report. Totals tied before release, and we made it a standard: business logic in gold, presentation in the report. [We worked really well together after that.]"
 
 **Closing statement:** "For me, the goal is never to win the argument. It's to land on the right answer and still have a good working relationship afterward. In this case he kept his report, the numbers stayed consistent, and we actually worked better together after that."
 
