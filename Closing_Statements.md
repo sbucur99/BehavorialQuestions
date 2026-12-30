@@ -73,3 +73,15 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 - **B.** "Usually a deadline depends on one or two things, not everything on my list. So I figure out what those are and protect them, and the rest gets handed off or moved, as long as I'm upfront about it early."
 - **C.** "Handing those reviews to my mid-level engineer wasn't just about saving time. It was a good chance for him to step up, so the busy week ended up helping the team too, not just me."
 - **D.** "I'd rather reset expectations early than heroically pull an all-nighter at the end. Working late might hit one deadline, but planning and being upfront is what lets you hit them consistently."
+
+---
+
+## 4. Stakeholders (directly or through your manager)
+
+**Picked: Medium D**
+
+### Medium options (about 15 seconds)
+- **A.** "I think stakeholders should feel comfortable coming straight to the engineer who builds the thing. It saves time, and you catch misunderstandings much earlier than if everything goes through two or three people."
+- **B.** "The key for me is speaking their language and getting decisions in writing. Finance doesn't care about Spark, they care whether the numbers tie, so that's how I talk to them."
+- **C.** "I work directly with the business day to day, but I'm careful about scope. Anything that changes priorities goes through the product owner, so I'm never making those calls on my own."
+- **D (picked).** "Building that direct relationship early pays off later. When something breaks at seven in the morning, finance already knows me and trusts me, so it's a quick conversation instead of a tense one."

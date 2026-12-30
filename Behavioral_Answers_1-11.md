@@ -58,6 +58,8 @@ The PO and architect stayed in the loop on decisions, and anything that changed 
 
 It was similar at Lilly and Allstate, just as a senior engineer. At Lilly I worked directly with QA and compliance, and at Allstate with actuaries and product managers on KPI definitions and report sign-off."
 
+**Closing statement:** "Building that direct relationship early pays off later. When something breaks at seven in the morning, finance already knows me and trusts me, so it's a quick conversation instead of a tense one."
+
 ---
 
 ## 5. Tell me about a time when you failed to achieve an expected outcome. What did you learn, and how did it influence your approach going forward?
