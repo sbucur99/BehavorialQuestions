@@ -24,3 +24,20 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 
 ### Long version (for "How do you handle conflict in general?")
 "In general, I try to handle these things professionally, not emotionally. Disagreements are normal, especially when everyone actually cares about getting it right. What helps most is starting with the other person's concern, then putting real numbers or a real example in front of both of us. Once we're looking at the same data, it usually stops being about whose idea wins, and the right answer is pretty obvious. And because nobody feels steamrolled, the working relationship ends up stronger, not weaker."
+
+---
+
+## 1b. Conflict between team members (dedupe debate)
+
+**Picked: Medium D**
+
+### Short options (5–10 seconds)
+- **A.** "When two good engineers disagree, I try not to pick a side. I'd rather set up a quick test and let the result decide."
+- **B.** "Both of them had a point, so I made sure nobody walked away feeling overruled."
+- **C.** "Writing the reasoning down meant we never had that same argument twice."
+
+### Medium options (about 15 seconds)
+- **A.** "When two good engineers disagree, I try not to just pick a side, because then someone feels overruled. Setting up a quick test on real data takes the opinions out of it, and both of them can see why one approach wins."
+- **B.** "Both of them were right about something. The hash really was simpler. So I made sure the engineer whose idea we didn't use still had a real part in the solution by writing the tests. That way nobody lost. We just picked the safer option together."
+- **C.** "The test settled that one debate, but writing the reasoning into our standards is what really paid off. The next time someone asked how we dedupe, the answer and the reason were already there, and we didn't have to go back and forth in PR comments again."
+- **D (picked).** "As a lead, I see my job in a disagreement as helping the team reach a good decision, not making every call myself. Giving them a fair way to settle it, with a test and real data, builds the kind of trust where they can work through the next one without me."

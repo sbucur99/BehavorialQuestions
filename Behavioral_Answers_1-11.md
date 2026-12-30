@@ -18,6 +18,8 @@ I got them on a quick call to hear both sides, then made the risk concrete: a ha
 
 The engineer who'd wanted the hash wrote the tests for it, so they owned part of the result, and I added the reasoning to our standards so the next debate starts there."
 
+**Closing statement:** "As a lead, I see my job in a disagreement as helping the team reach a good decision, not making every call myself. Giving them a fair way to settle it, with a test and real data, builds the kind of trust where they can work through the next one without me."
+
 **Closing statement:** "For me, the goal is never to win the argument. It's to land on the right answer and still have a good working relationship afterward. In this case he kept his report, the numbers stayed consistent, and we actually worked better together after that."
 
 > **If they ask about the hash:** They thought their way was the right one because it was simple. "And for a feed without a reliable unique ID, a hash is even riskier, because two real payments with the same account, amount and date would merge into one."
