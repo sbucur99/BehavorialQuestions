@@ -6,7 +6,7 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 
 ## 1. Conflict with a team member (BI developer)
 
-**Picked: Medium B**
+**Kept: your original. Extra closer: Medium B**
 
 ### Your original
 "In short, I always handle situations professionally instead of emotionally… numbers talk for themselves…"
@@ -46,7 +46,7 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 
 ## 2. Significant mistake (Lilly manifest)
 
-**Picked: Medium B**
+**Kept: your lesson line in the answer. Extra closer: Medium B**
 
 ### Short options (5–10 seconds)
 - **A.** "A lot of failures come from assumptions nobody wrote down, so now I put the failure rules in the contract before anything goes live."
@@ -63,7 +63,7 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 
 ## 3. Competing priorities (cutover week)
 
-**Picked: Medium A** (replaces the old ending in the answer)
+**Kept: your ending in the answer. Extra closer: Medium A**
 
 ### Old ending
 "That's pretty much how I handle it: figure out what the real deadline depends on, protect that, hand things off with context, and reset expectations early instead of late."
@@ -85,3 +85,15 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 - **B.** "The key for me is speaking their language and getting decisions in writing. Finance doesn't care about Spark, they care whether the numbers tie, so that's how I talk to them."
 - **C.** "I work directly with the business day to day, but I'm careful about scope. Anything that changes priorities goes through the product owner, so I'm never making those calls on my own."
 - **D (picked).** "Building that direct relationship early pays off later. When something breaks at seven in the morning, finance already knows me and trusts me, so it's a quick conversation instead of a tense one."
+
+---
+
+## 5. Failed to achieve an expected outcome (Allstate contracts)
+
+**Kept: your ending in the answer. Extra closer: Medium B**
+
+### Medium options (about 15 seconds)
+- **A.** "It taught me that the shortcut usually isn't a shortcut. Skipping the contract saved us maybe a week up front and cost us more than that in testing, and that's stuck with me on every project since."
+- **B (extra).** "These days, when I'm tempted to skip a step to save time, I ask myself whether I'd be comfortable explaining that choice later if it goes wrong. Usually the answer is no, so I don't skip it."
+- **C.** "The small feeds are the ones that get you, because nobody's watching them closely. So now every feed gets the same treatment, no matter how small or low-priority it seems."
+- **D.** "I'm actually glad it happened at Allstate, because by the time I got to JPMorgan, where I was leading the team, I already knew not to make that trade-off. It made me a better lead."
