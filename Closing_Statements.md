@@ -97,3 +97,15 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 - **B (extra).** "These days, when I'm tempted to skip a step to save time, I ask myself whether I'd be comfortable explaining that choice later if it goes wrong. Usually the answer is no, so I don't skip it."
 - **C.** "The small feeds are the ones that get you, because nobody's watching them closely. So now every feed gets the same treatment, no matter how small or low-priority it seems."
 - **D.** "I'm actually glad it happened at Allstate, because by the time I got to JPMorgan, where I was leading the team, I already knew not to make that trade-off. It made me a better lead."
+
+---
+
+## 6. Initiative (Lilly templates)
+
+**Picked: Medium A**
+
+### Medium options (about 15 seconds)
+- **A (picked).** "I try to fix the pattern, not just the instance. If I'm going to touch the same problem in ten places, it's worth spending the time once to make it go away for everyone."
+- **B.** "My thinking is, if the right way is also the easy way, people will just do it. You don't need to police standards if following them is less work than not following them."
+- **C.** "Nobody asked me to do it, but in a regulated environment, inconsistency eventually turns into an audit finding. I'd rather deal with it before someone else finds it."
+- **D.** "I like work like that, because it keeps paying off. Every feed we added after that was faster and safer, and nobody had to remember a long list of rules to get it right."

@@ -84,6 +84,8 @@ So alongside my normal feed work, I built reusable Python and Spark ingestion te
 
 After that, onboarding a new feed was mostly configuration instead of new code, and every feed produced the same audit trail, so QA's release reviews had a lot less back-and-forth."
 
+**Closing statement:** "I try to fix the pattern, not just the instance. If I'm going to touch the same problem in ten places, it's worth spending the time once to make it go away for everyone."
+
 > **If they ask how long onboarding took before and after:** "It went from writing and testing a new script to adding a config entry and running the standard tests. Days of work became mostly configuration."
 
 ---
