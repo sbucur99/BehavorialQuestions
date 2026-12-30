@@ -34,6 +34,8 @@ Our gate caught the row-count and checksum mismatch, so nothing partial reached 
 
 To stop it happening again, the ERP job now writes its manifest only after success, I added an alert before cutoff if a manifest is missing, and 'manifest only after success' went into every source contract. Lesson: put the failure rules in the contract before go-live, not after the first incident."
 
+**Closing statement:** "I'd rather catch a gap like that in a design review than at three in the morning. So these days, whenever I design something, I ask, 'What happens if this half-fails?' It's a simple question, but it would have caught this one."
+
 > **If they ask "If the gate caught it, why was it a mistake?":** "Because the gate only stopped bad data. It didn't stop the delay. The real fix was making sure a manifest could never appear before the extract finished."
 
 ---

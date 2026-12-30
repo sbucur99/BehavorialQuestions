@@ -41,3 +41,20 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 - **B.** "Both of them were right about something. The hash really was simpler. So I made sure the engineer whose idea we didn't use still had a real part in the solution by writing the tests. That way nobody lost. We just picked the safer option together."
 - **C.** "The test settled that one debate, but writing the reasoning into our standards is what really paid off. The next time someone asked how we dedupe, the answer and the reason were already there, and we didn't have to go back and forth in PR comments again."
 - **D (picked).** "As a lead, I see my job in a disagreement as helping the team reach a good decision, not making every call myself. Giving them a fair way to settle it, with a test and real data, builds the kind of trust where they can work through the next one without me."
+
+---
+
+## 2. Significant mistake (Lilly manifest)
+
+**Picked: Medium B**
+
+### Short options (5–10 seconds)
+- **A.** "A lot of failures come from assumptions nobody wrote down, so now I put the failure rules in the contract before anything goes live."
+- **B.** "I'd rather find a gap like that in a design review than at three in the morning."
+- **C.** "We got lucky the gate caught it, but I don't like relying on luck."
+
+### Medium options (about 15 seconds)
+- **A.** "The bigger lesson for me was that a lot of failures come from assumptions nobody wrote down. Now, when I design a pipeline, I write the failure rules into the contract up front, things like when a file counts as complete, so nobody downstream has to guess."
+- **B (picked).** "I'd rather catch a gap like that in a design review than at three in the morning. So these days, whenever I design something, I ask, 'What happens if this half-fails?' It's a simple question, but it would have caught this one."
+- **C.** "Honestly, we got a bit lucky that the gate caught it, and I don't like relying on luck. That's why the real fix went into the contract and the ERP job itself, not just into more alerting on our side."
+- **D.** "I think how you handle a mistake matters more than the mistake. I told the team and QA right away, fixed it, and then changed the process so it can't happen the same way again. That's what I'd want from anyone on my team, so it's what I try to do myself."
