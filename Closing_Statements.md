@@ -58,3 +58,18 @@ Picked options are also in Behavioral_Answers_1-11.md. Keep these as alternative
 - **B (picked).** "I'd rather catch a gap like that in a design review than at three in the morning. So these days, whenever I design something, I ask, 'What happens if this half-fails?' It's a simple question, but it would have caught this one."
 - **C.** "Honestly, we got a bit lucky that the gate caught it, and I don't like relying on luck. That's why the real fix went into the contract and the ERP job itself, not just into more alerting on our side."
 - **D.** "I think how you handle a mistake matters more than the mistake. I told the team and QA right away, fixed it, and then changed the process so it can't happen the same way again. That's what I'd want from anyone on my team, so it's what I try to do myself."
+
+---
+
+## 3. Competing priorities (cutover week)
+
+**Picked: Medium A** (replaces the old ending in the answer)
+
+### Old ending
+"That's pretty much how I handle it: figure out what the real deadline depends on, protect that, hand things off with context, and reset expectations early instead of late."
+
+### Medium options (about 15 seconds)
+- **A (picked).** "What I've learned is that most deadline problems are really communication problems. If I can tell people on Monday what's going to move, there's no drama on Friday, and people trust the dates I give them."
+- **B.** "Usually a deadline depends on one or two things, not everything on my list. So I figure out what those are and protect them, and the rest gets handed off or moved, as long as I'm upfront about it early."
+- **C.** "Handing those reviews to my mid-level engineer wasn't just about saving time. It was a good chance for him to step up, so the busy week ended up helping the team too, not just me."
+- **D.** "I'd rather reset expectations early than heroically pull an all-nighter at the end. Working late might hit one deadline, but planning and being upfront is what lets you hit them consistently."

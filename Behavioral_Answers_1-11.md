@@ -44,9 +44,9 @@ To stop it happening again, the ERP job now writes its manifest only after succe
 
 "We had a cutover at JPMorgan where the parallel-run reconciliation landed in the same week as my PR reviews and an on-call rotation, and finance needed sign-off by Friday to switch over. So I ranked everything by what that Friday deadline actually depended on.
 
-The reconciliation came first, so I blocked my mornings for it, no meetings. I swapped my on-call shift with a teammate, handed two PR reviews to my mid-level engineer with clear notes, and on Monday I agreed with the product owner to move a lower-priority enhancement to the next sprint. We got the Friday sign-off, and the switch went through without anything breaking.
+The reconciliation came first, so I blocked my mornings for it, no meetings. I swapped my on-call shift with a teammate, handed two PR reviews to my mid-level engineer with clear notes, and on Monday I agreed with the product owner to move a lower-priority enhancement to the next sprint. We got the Friday sign-off, and the switch went through without anything breaking."
 
-That's pretty much how I handle it: figure out what the real deadline depends on, protect that, hand things off with context, and reset expectations early instead of late."
+**Closing statement:** "What I've learned is that most deadline problems are really communication problems. If I can tell people on Monday what's going to move, there's no drama on Friday, and people trust the dates I give them."
 
 ---
 
