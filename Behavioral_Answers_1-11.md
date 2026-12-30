@@ -217,3 +217,59 @@ For the next couple of years, though, I want to stay hands-on through contract w
 It meant more design work up front and a review with the architect, so if it hadn't worked, we'd have lost time early in the project. But it paid off. It handled timing differences naturally, cut down the false exceptions, and it's still the core of the platform."
 
 **Closing statement:** "I'm comfortable taking a risk like that when I can back it up. I tested the idea on real data before asking anyone to commit to it."
+
+---
+
+# Communication and Collaboration
+
+---
+
+## 18. How do you deliver constructive feedback to your colleagues, and how do you respond when someone provides critical feedback about your work?
+
+"When I'm giving it, I keep it private and specific, and I always explain the why with an example. For instance, if someone used an append where we needed a MERGE, I'll walk through what happens on a rerun, so it sticks as a pattern and not just a correction. In code reviews I focus on correctness first, not style, so the feedback is about things that actually matter.
+
+When I'm getting it, I try to just listen first, ask for an example so I understand it, and say thanks. If they're right, I change it and say so openly, even in front of the team."
+
+**Closing statement:** "If people see me take feedback well, they're a lot more comfortable giving it, and that makes the whole team better."
+
+---
+
+## 19. Can you share an example of collaborating with colleagues from diverse cultural, professional, or technical backgrounds to achieve a common goal?
+
+"At JPMorgan it was a real mix. I had onshore and offshore engineers, plus finance analysts, risk SMEs and the source-system teams. Everyone had different priorities, different vocabulary and different time zones.
+
+What helped most was the data contract. It became our shared language: keys, timing, tolerances and the business date, written down so everyone meant the same thing. Written handoff notes covered the time zones, so the offshore team never waited overnight for an answer. And with finance, I'd translate technical issues into their terms, like 'pending until close' instead of pipeline jargon. That's how we got to an automated reconciliation that finance actually signed off on."
+
+**Closing statement:** "Most collaboration problems come down to people using the same words to mean different things, so I try to get that written down early."
+
+---
+
+## 20. How do you establish trust and build rapport with team members when joining a new organization?
+
+"Honestly, I listen first. In the first few weeks, I'll meet people one-on-one, learn how things work and why they work that way, and I try not to change anything before I understand it. Coming in as a contractor especially, people want to know you respect what they've already built.
+
+Then I build trust with small, reliable wins: fix something that's been bugging the team, do what I say I'll do, and give people credit publicly. After that it's the everyday stuff, like keeping stand-ups short, pairing on hard problems, and leaving good handoff notes so nobody's waiting on me."
+
+**Closing statement:** "Trust mostly comes from being consistent. If I say something will be done Thursday, it's done Thursday."
+
+---
+
+## 21. How do you actively contribute to maintaining a positive, collaborative, and productive team environment?
+
+"A few things. When something breaks, we do blameless reviews, so we fix the process, not the person. I keep our standards written down, so nobody has to guess what 'done' means. And I ask questions openly myself, even basic ones, so others feel comfortable doing the same.
+
+I also make sure good work gets seen. When someone on the team builds something, I mention it by name in front of stakeholders. And I try to protect the team's focus time by keeping meetings short and only inviting people who actually need to be there."
+
+**Closing statement:** "People do their best work when they're not worried about being blamed, so I try to make it safe to raise problems early."
+
+---
+
+## 22. How would you handle a situation where a developer on your team consistently underperforms despite receiving guidance and support?
+
+"First I'd want to really understand why. Is it a skill gap, unclear expectations, or something going on personally? The fix is different for each.
+
+If guidance hasn't worked, I'd put clear expectations in writing, with specific goals and a timeline, break their work into smaller pieces with check-ins, and pair with them on the next task so I can see where they're getting stuck. I'd also check whether our runbooks or specs are part of the problem, because sometimes the gap is in the documentation, not the person.
+
+If it still doesn't improve, I'd bring in the manager, and on a contract, the vendor or partner too, so it's handled fairly and documented."
+
+**Closing statement:** "I want to give someone a real chance to improve, but I also owe it to the rest of the team not to let it drag on."
