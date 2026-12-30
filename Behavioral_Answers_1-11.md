@@ -147,3 +147,73 @@ Finance kept a clean exception queue, fraud got activity in near real time, and 
 For example, one morning exceptions spiked. The impact was finance's queue, so the gate held the publish. I narrowed it to late-evening postings, all one day off. The root cause was an upstream change to the GL cutoff. I reloaded that business date once the extract was fixed, then added a business-date check at landing, so now it's caught before reconciliation runs."
 
 **Closing statement:** "For me, a fix isn't really done until there's a check that catches it next time. Otherwise you're just waiting for the same problem to come back."
+
+---
+
+# Career Goals and Motivation
+
+---
+
+## 12. What is motivating you to explore new career opportunities at this stage of your career?
+
+"The program I've been leading at JPMorgan has reached its goals. The reconciliation platform is live, finance is using it every day, and I'm wrapping up knowledge transfer and documentation now, so the timing works out well. I can start from early January, Monday the 4th.
+
+For my next contract, I'm looking for the same kind of work I do best: building Azure Databricks platforms, ideally somewhere regulated where data quality really matters and people depend on the numbers."
+
+**Closing statement:** "I like finishing a project properly and handing it over clean, and then taking what I learned to a new problem."
+
+> **If they ask why contract work:** "Contracts let me go deep on one platform, deliver it, and move to the next challenge. Over the last few years that's given me experience across Azure, AWS and GCP that I wouldn't have gotten in one place."
+
+---
+
+## 13. What aspects of your work do you find most exciting and rewarding?
+
+"Making numbers people can actually trust. My favorite moment on a project is when a team stops checking spreadsheets by hand because the pipeline proves the answer for them, and every number traces back to where it came from. At JPMorgan, that was finance going from matching three systems manually to just working the real exceptions each morning.
+
+The other part I really enjoy is watching people grow. Seeing the junior engineers on my team go from following runbooks to owning their own feeds was as rewarding as any technical work."
+
+**Closing statement:** "So it's really two things: data people can rely on, and a team that can run without me."
+
+---
+
+## 14. What interests you most about this particular role, and how does it align with your career aspirations?
+
+"It's really close to what I do best: [Azure Databricks, medallion pipelines, CI/CD]. And [one specific thing from the job description: the migration, the streaming work, building the platform from scratch] is exactly the kind of problem I like to own.
+
+It also lines up with where I'm heading. I want to keep designing and leading data platforms, but stay hands-on, and this role looks like it has both."
+
+**Closing statement:** "Honestly, it reads like the next logical step from what I've been doing at JPMorgan."
+
+> **Before the interview:** fill in the brackets from the job description. Pick one thing they'll actually care about, not a list.
+
+---
+
+## 15. Tell me about a time when you missed a deadline. What contributed to it, how did you communicate it, and what did you do differently afterward?
+
+"At Lilly, I was building a new set of quality reporting models for one of the plant teams, and we missed the date by about a week. What happened was that I needed access to a new source system, and in a GMP environment, access to validated systems goes through a formal approval. I requested it, but I assumed it would take a few days, and it took closer to two weeks.
+
+As soon as it was clear it wouldn't land in time, I told the team lead and the plant stakeholders, gave them a new date, and in the meantime built and tested everything I could against sample data, so once access came through it was mostly just pointing it at the real source.
+
+Since then, access requests are the very first thing I do on any new feed, before design even starts, because that's the part you can't speed up later."
+
+**Closing statement:** "I'd much rather have that conversation two weeks out than two days out, and starting the slow parts first means I rarely have to."
+
+---
+
+## 16. Where do you see yourself professionally in the next five years, and what are you doing to get there?
+
+"Deeper into data platform architecture: designing and leading lakehouse platforms, probably still in regulated industries like finance and pharma, because that's where getting the data right matters most.
+
+For the next couple of years, though, I want to stay hands-on through contract work, where I'm actually building and delivering. To keep growing, I'm staying current with the Databricks platform, things like liquid clustering and the Lakeflow tools, and I'm building a portfolio project on Azure that covers streaming and data quality end to end."
+
+**Closing statement:** "I don't want to move away from the code. I want to be the person who designs the platform and still helps build it."
+
+---
+
+## 17. When was the last time you took a significant professional risk? What influenced your decision, and what was the outcome?
+
+"At JPMorgan, I pushed for a different design for the reconciliation table than the team expected. The simpler option was a daily snapshot. I proposed one row per payment that fills in as the posting and ledger entry arrive. What drove it was that timing differences were causing most of our false exceptions, and a daily snapshot would have flagged the same pending payment again every single day.
+
+It meant more design work up front and a review with the architect, so if it hadn't worked, we'd have lost time early in the project. But it paid off. It handled timing differences naturally, cut down the false exceptions, and it's still the core of the platform."
+
+**Closing statement:** "I'm comfortable taking a risk like that when I can back it up. I tested the idea on real data before asking anyone to commit to it."
