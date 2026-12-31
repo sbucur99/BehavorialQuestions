@@ -429,3 +429,79 @@ Use Followups_and_Tradeoffs.txt. The shape of every answer is: what you chose, t
 > **Why Glue and EMR both?** "Glue for the many short, event-driven jobs, because it starts fast and bills per second. EMR for the heavy backfills, where we needed control over the cluster and spot pricing."
 
 > **Would you make the same decisions today?** "Mostly yes. The main things I'd revisit are liquid clustering instead of Z-ORDER for new tables, and serving gold straight from the lake with Databricks SQL instead of copying to Synapse."
+
+---
+
+# Agile
+
+---
+
+## 25. Walk me through the Agile process followed in your most recent project.
+
+"At JPMorgan we ran Scrum in two-week sprints. I run the daily stand-up, about 15 minutes, with blockers first, then SLAs and the offshore handoff. At sprint planning I work with the product owner and architect to break epics into stories, and mid-sprint we refine and size the next batch.
+
+At the end of the sprint we demo to finance and risk, then do a retro, and I turn the action items into team standards so they actually stick. And before anything goes to production, I run a release-readiness review: tests passed, approval recorded and rollback notes ready. In a SOX environment, that's our audit evidence."
+
+**Closing statement:** "The process itself is pretty standard. What made it work for us was keeping it tied to the business, so finance saw progress every two weeks instead of waiting for a big reveal."
+
+---
+
+## 26. What Agile ceremonies did you participate in, and what was your contribution to each?
+
+"Pretty much all of them, and I had a different role in each. Stand-up, I run. Sprint planning, I do with the product owner and architect, mostly breaking epics into stories the team can actually deliver. In refinement, I help size and split stories and write the acceptance criteria.
+
+In the sprint review, I demo new feeds and exception dashboards to finance and risk, together with our BI developer. In retros, I make sure the action items turn into real changes, not just notes. And release readiness before anything ships is basically my gate."
+
+**Closing statement:** "For me, the retro matters most. If the same problem comes up twice, it should already be a standard by the third sprint."
+
+---
+
+## 27. How long were your sprints, and how did your team determine sprint capacity?
+
+"Two weeks. For capacity, we'd look at how many days each person actually had that sprint, minus time off and on-call, and then sanity-check it against our recent velocity. If someone was going to be on call that sprint, we planned them lighter, because production support always eats into the week."
+
+**Closing statement:** "I'd rather commit to a bit less and deliver it than overcommit and carry stories over every sprint."
+
+---
+
+## 28. How did your team estimate user stories? Did you use story points or hours?
+
+"Story points, on a Fibonacci scale. We'd estimate together as a team by comparing with stories we'd done before, so a new feed onboarding might be similar to the last one. Data work has a lot of hidden risk, like surprises in the source data, so if a story involved a source we didn't know well, we'd do a short spike first to explore it, then estimate."
+
+**Closing statement:** "The spike is what kept our estimates honest. It's a lot easier to size something once you've actually looked at the data."
+
+---
+
+## 29. How did you collaborate with the Product Owner, Scrum Master, and other stakeholders?
+
+"The product owner set the priorities, and I worked closely with them and the architect on breaking epics into stories and writing acceptance criteria. Finance and risk came to sprint reviews, and I also met with them weekly on match rules and exceptions, so there were no surprises at the demo."
+
+**Closing statement:** "Each role had a clear job. The product owner decided what, the architect set the guardrails, and I owned how it got built."
+
+> **If there was no dedicated Scrum Master:** "We didn't have a dedicated Scrum Master, so the product owner and I split that role between us. I ran stand-up and retros, and they ran planning and the backlog."
+
+---
+
+## 30. What was your team's Definition of Ready and Definition of Done?
+
+"For Ready, a story needed clear acceptance criteria, the data contract or source access sorted out, dependencies known, and a size. If we didn't have access to the source yet, it wasn't ready, no matter how simple it looked.
+
+For Done, the PR had to be reviewed by someone other than the author, tests passing, data-quality checks in place, deployed through test with smoke checks, and the runbook updated."
+
+**Closing statement:** "The runbook being part of Done made a big difference. Nobody gets paged at 2 a.m. for something that was never documented."
+
+---
+
+## 31. How frequently did your team release features to production?
+
+"It depended a bit on the type of change. A new feed, a bug fix and a hotfix all moved a little differently. But normal feature work usually went out at the end of each two-week sprint, after a release-readiness review and a recorded approval. Urgent fixes went through the same gates, just faster, so nothing reached production without that approval trail."
+
+**Closing statement:** "In a regulated environment, a steady, predictable rhythm is worth more than speed. Finance knew when changes were coming, and audit could see every one."
+
+---
+
+## 32. How did you communicate blockers and manage dependencies across teams?
+
+"Inside the team, blockers came up in stand-up the same day, and if something was blocking offshore, I'd make sure it was answered before their day started. For dependencies on other teams, like a source system change, I'd reach out to that team's lead early, track it as a linked Jira item, and give the product owner a heads-up if it was going to put the sprint at risk."
+
+**Closing statement:** "The earlier a dependency is visible, the cheaper it is to deal with. Most of my job there is just not letting things sit quietly."
