@@ -273,3 +273,159 @@ If guidance hasn't worked, I'd put clear expectations in writing, with specific 
 If it still doesn't improve, I'd bring in the manager, and on a contract, the vendor or partner too, so it's handled fairly and documented."
 
 **Closing statement:** "I want to give someone a real chance to improve, but I also owe it to the rest of the team not to let it drag on."
+
+---
+
+# Project-Based Questions
+
+Question 23 asks about each experience: roles, challenges, impact, team, day to day, hands-on vs leadership, and ownership. Question 24 challenges your technical decisions; the "why this over that" answers are in Followups_and_Tradeoffs.txt.
+
+---
+
+## JPMorgan Chase: Lead Data Engineer (Azure, Jul 2024 – present)
+
+**Roles and responsibilities**
+
+"I'm the lead on the reconciliation data platform. I own it end to end, from the first conversation with a source team all the way to production support, within the architect's guardrails. That covers the data contracts, the architecture, the reconciliation engine, Spark and Delta tuning, Unity Catalog governance, CI/CD and cutovers. And I lead four data engineers. The underlying Azure infrastructure, things like networking and the Databricks workspace, was owned by our platform engineers."
+
+**Architecture in one breath**
+
+"It's a medallion lakehouse on Azure. ADF lands the data in ADLS, Databricks with Delta Live Tables builds bronze and silver, my reconciliation engine and the gold marts run as notebook tasks, and gold is published to Synapse for Power BI. There's also a separate Event Hubs streaming lane for fraud investigators. Batch gives finance the certified numbers, and streaming gives investigators near real-time activity."
+
+**Key challenges**
+
+"Three, really. It was brownfield, so finance relied on the old numbers every morning, and we had to run old and new in parallel and only switch after sign-off. Then correctness: most mismatches weren't real errors, they were timing, like business dates and late or split postings, so getting pending versus unmatched right mattered a lot. And it's regulated, SOX and PCI, so every step had to be rerunnable and provable."
+
+**Complex problem and business impact**
+
+"The reconciliation engine and the performance tuning, which were both my own builds. Analysts went from matching three systems by hand to working only the real exceptions, and each one traces back to source. And the main batch went from four and a half hours to under two and a half, with about 30 percent less compute, so it fits inside finance's morning window with room for a rerun."
+
+**Team size and structure**
+
+"About nine. Me as the lead, four data engineers, two on-shore and two offshore, with a mid-level and a junior on each side. Then a BI developer, a QA analyst, a product owner and an architect."
+
+**Day to day and stakeholders**
+
+"First thing, I check that last night's run published: feed arrivals, any gate holds, the Synapse load and exception volume. Then a quick stand-up, and most of the day is design, PR reviews and my own coding. I wrap up with handoff notes for offshore. Weekly, there's a sync with finance and risk on match rules and exceptions, sprint planning with the product owner and architect, and a release-readiness review before anything goes to production."
+
+**Hands-on versus leadership**
+
+"About 60 percent hands-on and 40 percent leading."
+
+**Ownership and decision-making**
+
+"I decide how things get built and lead the team building them. The product owner decides priorities, and the architect sets the enterprise guardrails and signs off on major designs. I built the reconciliation engine and the tuning myself, I designed the DLT pattern and built the core pipelines, and the engineers onboarded feeds on it. I contributed to the Fabric POC, the RAG data prep and the AKS setup, but I didn't own those."
+
+**Closing statement:** "It's the project where I grew the most, both technically and as a lead, because I owned the outcome, not just the code."
+
+---
+
+## Eli Lilly: Senior AWS Data Engineer (Jan 2022 – Jun 2024)
+
+**Roles and responsibilities**
+
+"I was a senior hands-on engineer on the AWS lakehouse behind manufacturing, supply and quality reporting, under GMP and Part 11. I built manifest-gated ingestion with Step Functions, Glue and EMR writing Iceberg tables, and dbt models on Redshift. I also owned getting the platform ready for the company's ERP modernization."
+
+**Architecture in one breath**
+
+"An Iceberg lakehouse on S3 with Redshift as the warehouse. Sources dropped files plus a manifest, the manifest triggered Step Functions, Glue handled most jobs and EMR the heavy ones, silver lived in Iceberg with full history, and dbt built the curated models in Redshift for QuickSight. It was batch only, on purpose, because release decisions needed complete data by 6 a.m., not speed."
+
+**Key challenges**
+
+"Late or partial feeds breaking everything downstream, and keeping history continuous while the ERP keys were changing underneath us."
+
+**Complex problem and business impact**
+
+"The manifest gate and the ERP crosswalk. Release-review prep went from about two days of spreadsheet work to ready by 6 a.m., and the platform ran about 35 percent faster at about 20 percent lower cost."
+
+**Team size and structure**
+
+"About eight. Four data engineers including me, a data scientist, a QA and validation analyst, a product owner and an architect."
+
+**Day to day and stakeholders**
+
+"Ops dashboards first thing, then stand-up, then building and reviewing PRs, and I was on call for P1 issues. Weekly, I'd sync with stakeholders on contracts and keys, sit in on ERP cutover reviews, and do release approvals with QA."
+
+**Hands-on versus leadership**
+
+"About 80 percent hands-on, and 20 percent design, standards and stakeholder work. No people management there."
+
+**Ownership and decision-making**
+
+"I owned the ingestion and release standards, the reusable ingestion templates and the ERP readiness work, and I gave design input within the architect's standards. I didn't run the ERP program itself, just the data platform's side of it."
+
+**Closing statement:** "Lilly is where I learned how much discipline regulated data needs, and that carried straight into JPMorgan."
+
+---
+
+## Allstate: Senior Data Engineer (GCP, Oct 2019 – Dec 2021)
+
+**Roles and responsibilities**
+
+"Claims, policy and billing analytics on GCP. I built Dataproc PySpark jobs for claim history and the MDM golden keys, BigQuery marts feeding Tableau, Composer for orchestration, and a Pub/Sub and Dataflow lane for claim intake. And I owned the migration of 25-plus legacy claims reports."
+
+**Architecture in one breath**
+
+"A medallion setup on GCP, but lake plus warehouse, not a lakehouse. Partner files came through an existing AWS exchange, raw files landed in Cloud Storage, Dataproc cleaned and matched them, and BigQuery held the curated and gold layers for Tableau. A Pub/Sub and Dataflow lane gave claim intake near real-time visibility, and the nightly batch reconciled it into the official claim record."
+
+**Key challenges**
+
+"Migrating those reports without breaking numbers the actuaries relied on, and the same policyholder showing up as several different customers across systems."
+
+**Complex problem and business impact**
+
+"The MDM match-and-merge gave every customer one golden key, so claims and billing finally lined up. And the BigQuery layout work, partitioning, clustering and aggregates, took recurring queries from about 18 seconds to under 6."
+
+**Team size and structure**
+
+"About seven. Four data engineers including me, a BI or Tableau developer, a QA analyst and a product manager."
+
+**Day to day and stakeholders**
+
+"Stand-up, triaging any failures, PR reviews, and during the migration, a lot of side-by-side validation sessions with the claims and actuarial teams."
+
+**Hands-on versus leadership**
+
+"About 85 percent hands-on, and 15 percent owning the migration cutovers and agreeing KPIs with the actuaries."
+
+**Ownership and decision-making**
+
+"I owned the migration and cutovers for the 25-plus reports, and I set the landing and quality-rule standards the other engineers followed. Platform architecture and team leadership weren't mine there."
+
+**Closing statement:** "Allstate taught me that a migration isn't done when the new system works. It's done when the business trusts it more than the old one."
+
+---
+
+## Volkswagen: Data Engineer (Azure, Jul 2017 – Sep 2019)
+
+"Azure data engineering for plant and quality reporting. ADF pipelines, Databricks jobs and dimensional models in Azure SQL Data Warehouse, with Azure DevOps for CI/CD. It was a lake plus warehouse setup, mostly batch. I got the morning plant batch down from three and a half hours to under two, and that's where I started mentoring offshore and junior engineers. It was a team of about six, and I was mostly hands-on."
+
+**Closing statement:** "It's where I got my Azure foundation, which made JPMorgan feel familiar later."
+
+---
+
+## JetBlue: ETL / Big Data Engineer (on-prem Hadoop, Dec 2015 – Jun 2017)
+
+"That was the on-prem Hadoop era: HDFS and Hive as the lake, Teradata as the warehouse, and Informatica for ETL. My job was keeping the daily and hourly loads complete before reporting, catching missing partitions and late files first. It was a small team of about five, fully hands-on, and all batch."
+
+**Closing statement:** "It's where I learned the fundamentals I still use everywhere: incremental loads, partitioning and reconciliation."
+
+---
+
+## 24. Challenging your technical decisions
+
+Use Followups_and_Tradeoffs.txt. The shape of every answer is: what you chose, the main reason, and when the other option would win.
+
+**Quick lines for the most common challenges:**
+
+> **Why DLT for bronze and silver but notebooks for gold?** "Bronze and silver are the same job for every feed, so declaring it once gives consistency and built-in quality checks. Reconciliation is procedural business logic with precise writes, so it needed the control of notebooks."
+
+> **Why batch reconciliation and not real time?** "A payment can't be called missing until the business date closes, so real time would have flooded analysts with false exceptions. Real time went where it actually helped, the fraud lane."
+
+> **Why Synapse and not Databricks SQL?** "Synapse was already the reporting layer, with finance's security model and Power BI on it. Moving mid-program meant re-validating SOX controls. Databricks SQL is the natural next step."
+
+> **Why Iceberg at Lilly?** "Glue, EMR and Athena all read it, and it gave us history and schema evolution without rewrites. Lilly didn't run Databricks, so Delta wasn't the natural fit."
+
+> **Why Glue and EMR both?** "Glue for the many short, event-driven jobs, because it starts fast and bills per second. EMR for the heavy backfills, where we needed control over the cluster and spot pricing."
+
+> **Would you make the same decisions today?** "Mostly yes. The main things I'd revisit are liquid clustering instead of Z-ORDER for new tables, and serving gold straight from the lake with Databricks SQL instead of copying to Synapse."
