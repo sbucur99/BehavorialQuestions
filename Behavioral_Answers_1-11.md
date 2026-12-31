@@ -505,3 +505,195 @@ For Done, the PR had to be reviewed by someone other than the author, tests pass
 "Inside the team, blockers came up in stand-up the same day, and if something was blocking offshore, I'd make sure it was answered before their day started. For dependencies on other teams, like a source system change, I'd reach out to that team's lead early, track it as a linked Jira item, and give the product owner a heads-up if it was going to put the sprint at risk."
 
 **Closing statement:** "The earlier a dependency is visible, the cheaper it is to deal with. Most of my job there is just not letting things sit quietly."
+
+---
+
+# Tricky Questions
+
+---
+
+## 33. Your strongest developer consistently delivers results but negatively impacts team morale. How would you handle it?
+
+"I'd talk to them one-on-one and be specific, not vague. Their results really matter, and I'd say that, but how they work with people is part of the job too. I'd give real examples of the impact, like people avoiding them in reviews, set clear expectations, and follow up in a couple of weeks to see if it's changed. If it doesn't improve, it becomes a performance conversation like any other."
+
+**Closing statement:** "Great output doesn't make it okay to bring the team down, because in the long run one person can't carry what a whole team delivers."
+
+---
+
+## 34. You discover a critical issue just before production release, but fixing it would delay an important business commitment. What would you do?
+
+"I wouldn't ship something I know is critically broken, especially with financial data. I'd go to the stakeholders right away with the impact and the options: push the date, release without the affected piece, or use a safe workaround if there is one. They make the business call, but with the full picture in front of them."
+
+**Closing statement:** "A delay is uncomfortable for a day. Wrong numbers in production can cost trust for months, so I'd rather have the hard conversation now."
+
+---
+
+## 35. Your team performs exceptionally well when you are present but struggles whenever you are unavailable. What does this tell you about your leadership?
+
+"Honestly, it tells me I've become a bottleneck. I'd fix it with better runbooks, spreading ownership of feeds around the team, and letting people make more of the day-to-day decisions themselves. That's actually what I did at JPMorgan with the junior engineers, moving them from following runbooks to owning feeds end to end."
+
+**Closing statement:** "A good lead should become less necessary over time, not more. If the team can't run without me, I haven't done my job."
+
+---
+
+## 36. You inherit a team that has lost confidence in leadership. How would you rebuild trust?
+
+"I'd start by listening, one-on-one, to find out what actually went wrong, without getting defensive about it. Then I'd just be consistent: do what I say I'll do, explain why I'm making decisions, give credit publicly, and fix a few small things quickly so people can see things are actually changing."
+
+**Closing statement:** "Trust comes back slowly, through small promises kept, not through one big speech."
+
+---
+
+## 37. A high-performing developer refuses to mentor junior team members, arguing that it affects their productivity. How would you handle it?
+
+"I'd take the concern seriously, because they're right that it costs time. But I'd explain that helping others grow is part of being senior, and then make it manageable: short, time-boxed pairing sessions, counting mentoring in their goals and workload, and giving them credit for it. And I'd point out it helps them too, because once the juniors can own feeds, that's work off their plate."
+
+**Closing statement:** "Mentoring feels slower at first, but it's what lets a team scale beyond one strong person."
+
+---
+
+## 39. A client repeatedly changes requirements but refuses to adjust the delivery timeline. How would you manage the situation?
+
+"I'd make the trade-off visible. Every change gets assessed for impact on scope, time and testing, and if the date really can't move, something else has to come out. The client gets to choose what matters most, but it's written down, so expectations stay realistic and nobody's surprised at delivery."
+
+**Closing statement:** "I'm not trying to say no to changes. I just want everyone to see what each change costs before we agree to it."
+
+---
+
+## 40. You discover a production issue caused by code you approved during a review. How would you take responsibility?
+
+"I'd own it. I approved it, so part of that miss is mine, and I'd say so. I'd fix the issue first, then run a blameless review on how it got through, and improve the process, maybe a test or a review checklist item that would have caught it."
+
+**Closing statement:** "If the reviewer doesn't own their part, reviews turn into a rubber stamp, so I hold myself to that first."
+
+---
+
+## 41. Your team fails to deliver because of an external dependency. Would you still consider yourself accountable?
+
+"Yes, for how we handled it. Did we spot the risk early? Did we have a fallback? Did we tell people in time? Even if the other team caused the delay, those parts were ours. Next time, I'd track that dependency earlier and have a backup plan ready."
+
+**Closing statement:** "I can't control another team, but I can control how early we see the risk and how well we communicate it."
+
+---
+
+## 42. A colleague asks you to approve a pull request without reviewing it because of an urgent deadline. How would you respond?
+
+"I wouldn't just approve it, especially somewhere regulated, where my approval is literally audit evidence. But I wouldn't block them either. I'd offer to do a quick, focused review of the risky parts right then, so they can make the deadline and the review still means something."
+
+**Closing statement:** "I want to help them hit the deadline. I just won't put my name on something I haven't looked at."
+
+---
+
+## 43. Tell me about a time when you had to unlearn something to become more effective.
+
+"Doing everything myself. As a senior engineer, if something broke, I just fixed it, and that was part of why I was good at the job. When I became a lead at JPMorgan, I had to step back and coach instead, so the team could own their feeds instead of depending on me. It felt slower at first, but the team actually got faster once I stopped being the fix for everything."
+
+**Closing statement:** "The hardest part was letting someone else take longer on something I could do quickly, but that's how people grow."
+
+---
+
+## 44. What is a professional weakness that has previously benefited you but could become a problem in a leadership role?
+
+"I'm very hands-on. That's helped me solve a lot of hard technical problems, but as a lead it can turn me into a bottleneck if I'm not careful. So I'm deliberate about delegating, and I keep my own coding to the pieces where I add the most, like the reconciliation engine and the performance tuning at JPMorgan."
+
+**Closing statement:** "I still love building. I've just learned to pick the pieces where my time matters most."
+
+---
+
+## 45. Management asks you to reduce testing efforts to meet a release deadline. Where would you draw the line?
+
+"I'm okay cutting scope or pushing back some non-critical tests, like cosmetic checks. But not the ones that protect correctness: reconciliation checks, regression tests on the financial logic, and the quality gates. I'd explain the risk in plain business terms, what could go wrong and who would see it, and offer to cut features instead of those tests."
+
+**Closing statement:** "I'd rather ship less that's right than more that might be wrong, especially when people make decisions on those numbers."
+
+---
+
+# Basic Tools and Software Engineering
+
+---
+
+## REST APIs, HTTP methods, status codes and authentication
+
+"REST APIs are how systems exchange data over HTTP. GET reads, POST creates, PUT or PATCH updates, and DELETE removes. The status code tells you what happened: 200s are success, 400s mean the request was wrong, like 401 for auth or 404 for not found, and 500s mean the server failed. For auth, it's usually OAuth tokens, API keys, or managed identity in Azure. When I pull from an API, I page through the results, back off if I get rate limited with a 429, save the raw JSON first, and load it incrementally."
+
+**Closing statement:** "I always land the raw response before transforming it, so if something looks off later, I can see exactly what the API sent."
+
+---
+
+## API testing and debugging with Postman
+
+"I use Postman to send requests and see what comes back. I keep requests in collections, with environment variables for dev, test and prod, and add simple checks on the status code and key fields. When something's off, I check the request, headers, auth token and response body, and then the service logs."
+
+**Closing statement:** "Most API issues turn out to be auth or a bad parameter, so I check those first."
+
+---
+
+## Git: branching, merging and conflict resolution
+
+"Feature branch off main, open a pull request, get it reviewed with the automated checks passing, then merge. If there's a conflict, I pull the latest main, sort out the conflicting lines, rerun the tests and push. And pretty much everything lives in Git: notebooks, pipeline definitions, ADF JSON, config and SQL."
+
+**Closing statement:** "Small, frequent PRs make conflicts rare and reviews actually useful."
+
+---
+
+## AI coding assistants: usage and validating generated code
+
+"I use them for boilerplate, tests and quick explanations, and they save real time. But I treat what they give me like code from a junior engineer: I read it, test it, check it against our standards and the data contract, and it goes through a PR like anything else. I never merge it unreviewed, and I don't paste sensitive data into it."
+
+**Closing statement:** "AI writes code fast, but I still own what goes into production."
+
+---
+
+## SDLC
+
+"Planning, requirements, design, development, testing, deployment and maintenance. In practice we ran it in two-week sprints: data contracts and requirements up front, design reviewed with the architect, code through PRs and CI, testing in lower environments, deployment with recorded approvals, and then production support with runbooks."
+
+**Closing statement:** "The phases are the same everywhere. What changes is how fast you cycle through them, and for us that was every two weeks."
+
+---
+
+## CI/CD pipelines and deployment
+
+"Everything's in Git. A pull request needs a reviewer other than the author, and the unit and regression tests run automatically. Then it deploys through dev, test and prod with environment parameters, we run smoke checks on a sample business date, and production needs a recorded approval, which is our SOX evidence. Every release has rollback notes too."
+
+**Closing statement:** "If deploying is scary, something's wrong with the process. A good pipeline makes releases boring."
+
+---
+
+## Debugging, troubleshooting, logging and monitoring
+
+"First I reproduce it and figure out who's affected. Then I go through the logs, the job history and the Spark UI, narrow down which step failed and what data caused it, and fix the actual cause. After that, I add a check or an alert so we catch it sooner next time. For monitoring, pipeline health comes from job and SLA alerts, and data health from a data-quality dashboard I check every morning."
+
+**Closing statement:** "The goal is to know something's broken before finance does."
+
+---
+
+## Unit testing, integration testing and code coverage
+
+"Unit tests check one piece of logic on a small set of handmade data, and they run in CI with pytest and PySpark. Integration tests run the pieces together in a test environment, like a sample feed all the way from landing through to gold, and check counts, totals and edge cases like late postings. For coverage, I focus on what matters: reconciliation labeling, dedupe and the SCD2 history logic get tested on every branch."
+
+**Closing statement:** "I'd rather have strong coverage on the logic that moves money than chase a percentage on glue code."
+
+---
+
+## Code review practices and coding standards
+
+"Every change goes through a PR, someone other than the author reviews it, and the automated checks run first. When I review, I look at correctness first, so keys, joins, rerun safety and nulls, then readability, then style. And I explain the why with an example. Our standards were written down: naming, audit columns, idempotent writes, no secrets in code, tests for business logic and a runbook update. Linters handle the style side automatically."
+
+**Closing statement:** "A good code review teaches something. A great one prevents the next incident."
+
+---
+
+## Basic software security principles
+
+"Least privilege everywhere: access through groups, a separate service principal for each production job, and no personal access in prod. No secrets in code or Git, so managed identities and Key Vault. Sensitive data gets masked or tokenized, everything's encrypted in transit and at rest, and access is logged. I also validate inputs at the boundary, like schema checks on incoming files, and keep libraries patched."
+
+**Closing statement:** "Give every job exactly the access it needs and nothing more, so one bug can't touch everything."
+
+---
+
+## Design patterns and software engineering principles
+
+"In data engineering, the ones I use most are idempotent writes, so running something twice gives the same result; config over code, so a new feed is just a config entry; separation of concerns, where bronze, silver and gold each have one job; and fail fast, so a missing parameter or a broken schema stops the run early. More generally, DRY, so you fix something once and every feed gets the fix, and KISS, keep it simple. Plus patterns like strategy, where each load type gets its own method, like the Switch on load type in our ADF pipeline."
+
+**Closing statement:** "Simple, rerunnable and well-documented beats clever every time, especially when someone else has to support it."
